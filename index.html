@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>Tim's Mobile Mechanic | Mobile Auto Repair in Spokane, WA</title>
+<style>
+:root{--navy:#0F172A;--cobalt:#2563EB;--cobalt-d:#1D4ED8;--slate:#F8FAFC;--ink:#1E293B;--muted:#64748B;--line:#E2E8F0;--amber:#FBBF24}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--slate);line-height:1.6;-webkit-text-size-adjust:100%}
+a{color:inherit;text-decoration:none}
+img,svg{display:block;max-width:100%}
+.wrap{width:100%;max-width:1120px;margin:0 auto;padding:0 20px}
+.preview-bar{background:#1E293B;color:#CBD5E1;font-size:.78rem;text-align:center;padding:8px 14px;letter-spacing:.01em}
+.preview-bar strong{color:#fff}
+header.site{position:sticky;top:0;z-index:50;background:rgba(15,23,42,.96);backdrop-filter:blur(8px);border-bottom:1px solid rgba(255,255,255,.08)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px;padding:8px 20px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;font-weight:800;font-size:1.05rem;min-width:0}
+.brand .logo{width:36px;height:36px;border-radius:10px;background:var(--cobalt);display:grid;place-items:center;flex:0 0 auto}
+.nav-links{display:none;gap:26px;color:#CBD5E1;font-weight:600;font-size:.95rem}
+.nav-links a:hover{color:#fff}
+.nav-actions{display:flex;align-items:center;gap:8px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:12px;font-weight:700;padding:14px 22px;min-height:48px;border:2px solid transparent;cursor:pointer;font-size:1rem;transition:transform .15s,background .15s,box-shadow .15s;text-align:center}
+.btn:active{transform:scale(.98)}
+.btn-primary{background:var(--cobalt);color:#fff;box-shadow:0 8px 20px rgba(37,99,235,.35)}
+.btn-primary:hover{background:var(--cobalt-d)}
+.btn-ghost{background:rgba(255,255,255,.06);color:#fff;border-color:rgba(255,255,255,.3)}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.btn-sm{padding:9px 14px;min-height:42px;font-size:.9rem;border-radius:10px}
+.header-call{color:#fff;display:inline-flex;align-items:center;gap:6px;font-weight:700;font-size:.9rem;padding:8px}
+.hero{background:radial-gradient(1200px 500px at 80% -10%,rgba(37,99,235,.45),transparent 60%),linear-gradient(160deg,#0F172A 0%,#111C36 60%,#0B1224 100%);color:#fff;padding:56px 0 64px;overflow:hidden}
+.hero-grid{display:grid;gap:36px;align-items:center}
+.badge{display:inline-flex;flex-wrap:wrap;align-items:center;gap:8px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:7px 14px;font-size:.85rem;font-weight:600;color:#E2E8F0}
+.stars{color:var(--amber);letter-spacing:1px}
+h1{font-size:clamp(2rem,6vw,3.4rem);line-height:1.1;font-weight:800;margin:18px 0 14px;letter-spacing:-.02em}
+h1 span{color:#60A5FA}
+.lead{font-size:clamp(1.02rem,2.2vw,1.2rem);color:#CBD5E1;max-width:560px}
+.hero-cta{display:flex;flex-direction:column;gap:12px;margin-top:28px}
+.hero-points{display:flex;flex-wrap:wrap;gap:10px 20px;margin-top:26px;color:#CBD5E1;font-size:.92rem}
+.hero-points li{list-style:none;display:flex;align-items:center;gap:7px}
+.hero-points svg{color:#34D399}
+.hero-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:20px;padding:26px}
+.hero-card h3{font-size:1.1rem;margin-bottom:14px}
+.hero-card ul{list-style:none;display:grid;gap:12px}
+.hero-card li{display:flex;gap:12px;align-items:flex-start;color:#E2E8F0}
+.hero-card li span.ic{width:34px;height:34px;border-radius:9px;background:rgba(37,99,235,.3);color:#93C5FD;display:grid;place-items:center;flex:0 0 auto}
+.hero-card .call{margin-top:20px;display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--cobalt);border-radius:12px;padding:14px 16px;font-weight:800}
+section{padding:64px 0}
+.eyebrow{color:var(--cobalt);font-weight:800;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase}
+h2{font-size:clamp(1.6rem,4vw,2.3rem);color:var(--navy);line-height:1.2;margin:8px 0 12px;letter-spacing:-.01em}
+.section-head{max-width:660px;margin-bottom:34px}
+.section-head p{color:var(--muted)}
+.about{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.about-grid{display:grid;gap:28px}
+.about p{color:#475569;font-size:1.05rem}
+.note{display:inline-block;margin-top:14px;font-size:.82rem;color:var(--muted);background:var(--slate);border:1px dashed #CBD5E1;border-radius:8px;padding:6px 10px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.stat{background:var(--navy);color:#fff;border-radius:16px;padding:18px 14px;text-align:center}
+.stat b{display:block;font-size:1.6rem;color:#60A5FA}
+.stat span{font-size:.82rem;color:#CBD5E1}
+.services-grid{display:grid;gap:18px;grid-template-columns:1fr}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(15,23,42,.08)}
+.card .ic{width:52px;height:52px;border-radius:14px;background:#EFF6FF;color:var(--cobalt);display:grid;place-items:center;margin-bottom:16px}
+.card h3{color:var(--navy);font-size:1.1rem;margin-bottom:6px}
+.card p{color:var(--muted);font-size:.95rem}
+.contact{background:var(--navy);color:#fff}
+.contact h2{color:#fff}
+.contact-grid{display:grid;gap:32px}
+.info-list{list-style:none;display:grid;gap:18px;margin-top:20px}
+.info-list li{display:flex;gap:14px;align-items:flex-start}
+.info-list .ic{width:44px;height:44px;border-radius:12px;background:rgba(37,99,235,.25);color:#93C5FD;display:grid;place-items:center;flex:0 0 auto}
+.info-list small{display:block;color:#94A3B8;font-size:.8rem;text-transform:uppercase;letter-spacing:.08em;font-weight:700}
+.info-list a.phone{font-size:1.4rem;font-weight:800;color:#fff}
+.info-list a.phone:hover{color:#93C5FD}
+.form{background:#fff;color:var(--ink);border-radius:20px;padding:26px 22px;box-shadow:0 20px 50px rgba(0,0,0,.3)}
+.form h3{color:var(--navy);font-size:1.25rem;margin-bottom:4px}
+.form>p{color:var(--muted);font-size:.92rem;margin-bottom:18px}
+.field{margin-bottom:14px}
+label{display:block;font-weight:600;font-size:.9rem;margin-bottom:6px;color:#334155}
+input,select,textarea{width:100%;font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid #CBD5E1;border-radius:10px;background:#fff;color:var(--ink);min-height:48px}
+textarea{min-height:110px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--cobalt);box-shadow:0 0 0 3px rgba(37,99,235,.18)}
+.form .btn{width:100%;border:none;margin-top:4px}
+.confirm{display:none;margin-top:14px;background:#ECFDF5;border:1px solid #6EE7B7;color:#065F46;border-radius:10px;padding:12px 14px;font-size:.93rem;font-weight:600}
+.confirm.show{display:block}
+footer{background:#0B1224;color:#94A3B8;text-align:center;font-size:.88rem;padding:28px 20px}
+footer strong{color:#E2E8F0}
+.mobile-call{position:fixed;left:14px;right:14px;bottom:14px;z-index:60;display:flex;gap:10px}
+.mobile-call .btn{flex:1;box-shadow:0 10px 24px rgba(0,0,0,.25)}
+.mobile-call .btn-call{background:#fff;color:var(--navy);border-color:var(--line)}
+@media(min-width:640px){.hero-cta{flex-direction:row;flex-wrap:wrap}.services-grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:900px){
+ .nav-links{display:flex}
+ .hero{padding:84px 0 96px}
+ .hero-grid{grid-template-columns:1.25fr .9fr;gap:48px}
+ .about-grid{grid-template-columns:1.3fr 1fr;align-items:center}
+ .services-grid{grid-template-columns:repeat(3,1fr)}
+ .contact-grid{grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+ .form{padding:32px}
+ .mobile-call{display:none}
+ .header-call{display:none}
+}
+@media(max-width:899px){body{padding-bottom:84px}}
+@media(max-width:420px){.nav .btn-sm{padding:8px 10px;font-size:.82rem}.brand{font-size:.95rem}}
+</style>
+</head>
+<body>
+
+<div class="preview-bar">Website Preview Concept — Built for <strong>Tim's Mobile Mechanic</strong> (Sample Mockup · Working Tap-to-Call Fixed)</div>
+
+<header class="site">
+  <div class="nav wrap">
+    <a class="brand" href="#top" aria-label="Tim's Mobile Mechanic home">
+      <span class="logo"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18v3h3l6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-2.4 2.6-2.6z"/></svg></span>
+      Tim's Mobile Mechanic
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="header-call" href="tel:5098249766" aria-label="Call (509) 824-9766"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></a>
+      <a class="btn btn-primary btn-sm" href="#contact">We Come To You</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="badge"><span class="stars" aria-hidden="true">★★★★★</span> 4.6 ★ · 47 Google Reviews · Spokane Mobile Auto Repair</div>
+      <h1>Spokane's On-Site Mobile Mechanic — <span>We Come To You</span></h1>
+      <p class="lead">Honest, convenient auto repair right in your driveway or parking lot. Diagnostics, brakes, batteries, starters and more — no tow truck needed.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#contact">We Come To You</a>
+        <a class="btn btn-ghost" href="tel:5098249766">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+          Call (509) 824-9766</a>
+      </div>
+      <ul class="hero-points">
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>No towing</li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Upfront communication</li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Spokane &amp; Spokane County</li>
+      </ul>
+    </div>
+    <aside class="hero-card" aria-label="Why mobile service">
+      <h3>Skip the shop. Skip the tow.</h3>
+      <ul>
+        <li><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 3l9 8"/><path d="M5 10v10h14V10"/></svg></span><span><strong>At home or at work</strong><br>Repairs done where your car is parked.</span></li>
+        <li><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span><strong>Save time</strong><br>No waiting rooms, no drop-offs.</span></li>
+        <li><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6l-8-3z"/><path d="m9 12 2 2 4-4"/></svg></span><span><strong>Honest answers</strong><br>Clear explanations before work begins.</span></li>
+      </ul>
+      <a class="call" href="tel:5098249766"><span>Tap to call</span><span>(509) 824-9766</span></a>
+    </aside>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <div>
+      <span class="eyebrow">About</span>
+      <h2>Dependable mobile auto repair across Spokane</h2>
+      <p>Tim's Mobile Mechanic brings the shop to you. From a check-engine light to worn brakes or a dead battery, Tim handles on-site diagnostics and repairs across Spokane and the surrounding Spokane County area — with clear, upfront communication so you always know what's going on with your vehicle before any work starts.</p>
+      <span class="note">Sample preview copy — customizable with Tim's own story and details.</span>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>4.6★</b><span>Google rating</span></div>
+      <div class="stat"><b>47</b><span>Google reviews</span></div>
+      <div class="stat"><b>100%</b><span>Mobile service</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Services</span>
+      <h2>Mobile repair services, done on-site</h2>
+      <p>Sample list of common mobile mechanic services — easy to adjust to match exactly what Tim offers.</p>
+    </div>
+    <div class="services-grid">
+      <article class="card"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M4 9h3M4 15h3M17 9h3M17 15h3M9 4v3M15 4v3M9 17v3M15 17v3"/></svg></div><h3>Check Engine &amp; Computer Diagnostics</h3><p>Warning light on? On-site scan and diagnostics to find the real problem.</p></article>
+      <article class="card"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/></svg></div><h3>Brake Pads, Rotors &amp; Repairs</h3><p>Squeaking, grinding or soft pedal? Pads, rotors and brake repairs in your driveway.</p></article>
+      <article class="card"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="13" rx="2"/><path d="M6 7V4h3v3M15 7V4h3v3M6 13h3M7.5 11.5v3M15 13h3"/></svg></div><h3>Battery Testing &amp; Replacement</h3><p>Won't start on a cold morning? Battery test and replacement on the spot.</p></article>
+      <article class="card"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"/></svg></div><h3>Starter &amp; Alternator Replacement</h3><p>Clicking, slow cranking or charging issues fixed where your car sits.</p></article>
+      <article class="card"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg></div><h3>Mobile Oil Changes &amp; Maintenance</h3><p>Routine oil changes, filters and maintenance without the trip to the shop.</p></article>
+      <article class="card"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.5"/><path d="M12 3v5.5M4.2 16.5l4.8-2.8M19.8 16.5 15 13.7"/></svg></div><h3>Tire Service &amp; Roadside Fixes</h3><p>Flat tires, spare swaps and quick roadside fixes to get you moving again.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap contact-grid">
+    <div>
+      <span class="eyebrow" style="color:#93C5FD">Contact</span>
+      <h2>We Come To You</h2>
+      <p style="color:#CBD5E1">Tell Tim what's going on with your vehicle and where it's parked, or call directly.</p>
+      <ul class="info-list">
+        <li><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span>
+          <span><small>Phone · Tap to call</small><a class="phone" href="tel:5098249766">(509) 824-9766</a></span></li>
+        <li><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+          <span><small>Address</small><span>2918 N Nevada St, Spokane, WA 99207</span></span></li>
+        <li><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></span>
+          <span><small>Service Area</small><span>Spokane &amp; Spokane Valley — surrounding Spokane County, WA</span></span></li>
+      </ul>
+    </div>
+    <form class="form" id="serviceForm" novalidate>
+      <h3>Request Mobile Service</h3>
+      <p>Fill out the form and Tim will get back to you.</p>
+      <div class="field"><label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name" placeholder="Your name" required></div>
+      <div class="field"><label for="contactInfo">Phone or Email</label><input id="contactInfo" name="contact" type="text" autocomplete="tel" placeholder="Best way to reach you" required></div>
+      <div class="field"><label for="vehicle">Vehicle Year / Make / Model</label><input id="vehicle" name="vehicle" type="text" placeholder="e.g., 2014 Ford F-150"></div>
+      <div class="field"><label for="service">Service Needed</label>
+        <select id="service" name="service">
+          <option value="">Choose a service…</option>
+          <option>Check Engine &amp; Computer Diagnostics</option>
+          <option>Brake Pads, Rotors &amp; Repairs</option>
+          <option>Battery Testing &amp; Replacement</option>
+          <option>Starter &amp; Alternator Replacement</option>
+          <option>Mobile Oil Change &amp; Maintenance</option>
+          <option>Tire Service &amp; Roadside Fix</option>
+          <option>Something else / Not sure</option>
+        </select></div>
+      <div class="field"><label for="details">Location / Issue</label><textarea id="details" name="details" placeholder="Where is the vehicle parked, and what's it doing?"></textarea></div>
+      <button class="btn btn-primary" type="submit">We Come To You — Request Service</button>
+      <div class="confirm" id="confirm" role="status" aria-live="polite">Preview Mode: On your live site, service requests go straight to your phone or email.</div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p><strong>Preview concept</strong> for Tim's Mobile Mechanic · Spokane, WA · Sample mockup — not the official website.</p>
+</footer>
+
+<div class="mobile-call" aria-label="Quick actions">
+  <a class="btn btn-call" href="tel:5098249766"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call</a>
+  <a class="btn btn-primary" href="#contact">We Come To You</a>
+</div>
+
+<script>
+document.getElementById('serviceForm').addEventListener('submit', function (event) {
+  event.preventDefault();
+  var c = document.getElementById('confirm');
+  c.classList.add('show');
+});
+</script>
+</body>
+</html>
